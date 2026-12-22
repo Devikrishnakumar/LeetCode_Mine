@@ -5,6 +5,6 @@ class Solution:
         b=0
         for i in nums:
             s+=str(i)
-        for i in s:
-            b+=int(i)
+            for x in str(i):
+                b+=int(x)
         return a-b
