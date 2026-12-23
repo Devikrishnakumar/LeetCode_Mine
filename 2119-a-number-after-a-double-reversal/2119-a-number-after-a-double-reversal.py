@@ -1,7 +1,6 @@
 class Solution:
     def isSameAfterReversals(self, num: int) -> bool:
         s=str(num)
-        a=""
         k=s[::-1]
         a=int(k)
         m=str(a)
