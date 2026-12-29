@@ -11,6 +11,5 @@ class Solution:
         for i in range(len(a)):
             if a[i]<c and a[i]>b:
                 b=int(a[i])
-        
         return b
         
